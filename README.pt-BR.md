@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # snippet-pixel-measure
 
@@ -19,6 +19,8 @@ bem além disso. Roda localmente, só com a biblioteca padrão do Python.
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -132,6 +134,24 @@ Trate o resultado como estimativa próxima da largura no navegador, útil
 para decidir se um título ou uma descrição corre risco de corte, não como
 o pixel exato onde o corte cai. Os testes rodam com
 `python -m unittest test_snippet_pixel_measure`.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é title tag?](https://lucasferrazseo.com/glossario/title-tag/) (verbete do glossário da Lucas Ferraz SEO): o que é a title tag, o limite em pixels e a diferença para o H1.
+- [O que é meta description?](https://lucasferrazseo.com/glossario/meta-description/) (verbete do glossário da Lucas Ferraz SEO): o que é meta description e quanto texto cabe antes do corte.
+- [Simulador de snippet do Google](https://lucasferrazseo.com/ferramentas/simulador-de-snippet-do-google/) (ferramenta on-line gratuita da Lucas Ferraz SEO): mostra título e meta description no computador e no celular, no navegador, com o título medido em pixels.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type): CLI que propõe o tipo de página dominante no top 10 de uma busca.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI que confere a hierarquia de headings: H1 único, sem nível pulado, sem heading vazio.
+- [og-image-check](https://github.com/LucasFerrazSEO/og-image-check): CLI que confere se a og:image de uma URL existe e informa as dimensões reais.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI que transforma uma URL no markdown limpo que um crawler de IA lê sem JavaScript.
 
 ## Como contribuir
 

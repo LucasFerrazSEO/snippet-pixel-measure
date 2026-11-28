@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # snippet-pixel-measure
 
@@ -19,6 +19,8 @@ standard library only.
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -131,6 +133,24 @@ Treat the result as an estimate close to the browser width, useful for
 deciding whether a title or description is at risk of being cut, not as
 the exact pixel where the cut falls. Run the tests with
 `python -m unittest test_snippet_pixel_measure`.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é title tag?](https://lucasferrazseo.com/glossario/title-tag/) (glossary entry, Lucas Ferraz SEO): what the title tag is, its pixel limit and how it differs from the H1.
+- [O que é meta description?](https://lucasferrazseo.com/glossario/meta-description/) (glossary entry, Lucas Ferraz SEO): what a meta description is and how much text fits before the cut.
+- [Simulador de snippet do Google](https://lucasferrazseo.com/ferramentas/simulador-de-snippet-do-google/) (free online tool, Lucas Ferraz SEO): previews title and meta description on desktop and mobile in the browser, with the title measured in pixels.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type): CLI that proposes the dominant page type in the top 10 of a search.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
+- [og-image-check](https://github.com/LucasFerrazSEO/og-image-check): CLI that checks a URL's og:image exists and reports its real dimensions.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI that turns a URL into the clean markdown an AI crawler reads without JavaScript.
 
 ## Contributing
 
