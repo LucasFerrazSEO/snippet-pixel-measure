@@ -13,8 +13,29 @@ standard library only.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line tool that estimates title and meta description width in pixels |
+| Who it is for | SEO professionals and content editors writing titles and meta descriptions |
+| Problem it solves | Google truncates snippets by rendered pixels, so a title within the character limit can already be cut |
+| What it checks | Title width (Arial 20px), meta description width (Arial 14px), share of the desktop or mobile limit, cut risk |
+| Input | Title (`--titulo`) and meta description (`--meta`) text, optional `--mobile` |
+| Output | Terminal report with characters, estimated pixels, percentage of the limit and verdict |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, with no external dependencies |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Google search result snippets |
+| Limitations | An estimate from Arial metrics with assumed font and size, not the exact pixel where Google cuts |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Online version | [Simulador de snippet do Google](https://lucasferrazseo.com/ferramentas/simulador-de-snippet-do-google/) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [Requirements](#requirements)
 - [Installation](#installation)

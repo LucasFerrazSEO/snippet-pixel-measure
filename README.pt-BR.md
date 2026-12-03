@@ -13,8 +13,29 @@ bem além disso. Roda localmente, só com a biblioteca padrão do Python.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando que estima a largura em pixels do título e da meta description |
+| Para quem é | Profissionais de SEO e editores de conteúdo que escrevem títulos e meta descriptions |
+| Problema que resolve | O Google corta o snippet por pixels renderizados, então um título dentro do limite de caracteres já pode ser cortado |
+| O que verifica | Largura do título (Arial 20px), largura da meta description (Arial 14px), fração do limite de desktop ou celular, risco de corte |
+| Entrada | Texto do título (`--titulo`) e da meta description (`--meta`), com `--mobile` opcional |
+| Saída | Relatório no terminal com caracteres, pixels estimados, percentual do limite e veredito |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente, sem dependências externas |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | Snippets dos resultados de busca do Google |
+| Limitações | Estimativa por métricas do Arial com fonte e tamanho presumidos, não o pixel exato em que o Google corta |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versão online | [Simulador de snippet do Google](https://lucasferrazseo.com/ferramentas/simulador-de-snippet-do-google/) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)
