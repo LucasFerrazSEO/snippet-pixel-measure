@@ -29,7 +29,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Google search result snippets |
 | Limitations | An estimate from Arial metrics with assumed font and size, not the exact pixel where Google cuts |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
 | Online version | [Simulador de snippet do Google](https://lucasferrazseo.com/ferramentas/simulador-de-snippet-do-google/) |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 

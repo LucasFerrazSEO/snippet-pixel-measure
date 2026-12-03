@@ -30,7 +30,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Snippets de los resultados de búsqueda de Google |
 | Limitaciones | Una estimación con métricas de Arial y fuente y tamaño supuestos, no el píxel exacto en que Google corta |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Versión en línea | [Simulador de snippet do Google](https://lucasferrazseo.com/ferramentas/simulador-de-snippet-do-google/) |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
