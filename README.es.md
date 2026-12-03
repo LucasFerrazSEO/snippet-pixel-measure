@@ -12,6 +12,8 @@ mucho antes de los 60 caracteres; un título de letras estrechas cabe mucho
 más allá. Se ejecuta localmente y usa solo la biblioteca estándar de
 Python.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)

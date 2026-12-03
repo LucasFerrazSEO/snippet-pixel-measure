@@ -11,6 +11,8 @@ title full of capital "W" overflows well before 60 characters; a title of
 narrow letters only fits well beyond that. It runs locally with the Python
 standard library only.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)

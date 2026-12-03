@@ -11,6 +11,8 @@ por número de caracteres. Um título cheio de "W" maiúsculo estoura bem
 antes de chegar em 60 caracteres; um título só de letras estreitas cabe
 bem além disso. Roda localmente, só com a biblioteca padrão do Python.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)
